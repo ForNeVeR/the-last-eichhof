@@ -74,6 +74,7 @@ The main licenses present across the sources of this repository are [the MIT lic
 [mobygames.ahp]: https://www.mobygames.com/company/1020/alpha-helix-productions/
 [mobygames.tle]: https://www.mobygames.com/game/925/the-last-eichhof/
 [releases]: https://github.com/ForNeVeR/the-last-eichhof/releases
+[reuse.spec]: https://reuse.software/spec-3.3/
 [screenshot.credits-1]: docs/credits.1.png
 [screenshot.credits-2]: docs/credits.2.png
 [screenshot.menu]: docs/screen.menu.png
